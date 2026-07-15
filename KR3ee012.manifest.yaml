@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ee012/v1
 canonical_location: https://kanripo.org/bkk/KR3ee012/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 針灸易學
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ee012_000.yaml, hash: 'sha256:75adfe519c2bcb19d0e1e3bd31ebec80466c46e6de6607ffd0a94075bb86b19a'}
-  - {seq: 1, filename: KR3ee012_001.yaml, hash: 'sha256:a8fde4bb20300167eca587dd63f33c2d6e45797d912a22de59cda762933bdf5d'}
-  - {seq: 3, filename: KR3ee012_003.yaml, hash: 'sha256:b13b97362dd831b41e4c09aceb757c6af18f00761061936c238431922e9c79a8'}
+  - {seq: 0, filename: KR3ee012_000.yaml, hash: 'sha256:a56d854ce44e61e17453bd5e23892c9fc8b312a13b948e56d903f30f42b8a42c'}
+  - {seq: 1, filename: KR3ee012_001.yaml, hash: 'sha256:2089a80231fa5f631e0b367fd2518238801ff6eeb98938533cb89cde3de6dc66'}
+  - {seq: 3, filename: KR3ee012_003.yaml, hash: 'sha256:aae18b336199199cfa7b17cbb87e3cd86a69761c98972f32689bb9619560b404'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ee012_000.markers.yaml, hash: 'sha256:cae0fdd8aa122cf702db83be6a320e6beffa82026b6bbf885064ad61f06af7f1'}
-  - {seq: 1, role: markers, filename: assets/KR3ee012_001.markers.yaml, hash: 'sha256:1ed6c753ee6114e42cb7b8a6453b6089ca96a16a63c5e6efff0c9dc80ca1c8e0'}
-  - {seq: 3, role: markers, filename: assets/KR3ee012_003.markers.yaml, hash: 'sha256:15d00eecf9409cbb4d614fc7d61ceab01ef9a5940b137301fbe81e8afdaefc65'}
+  - {seq: 0, role: markers, filename: assets/KR3ee012_000.markers.yaml, hash: 'sha256:6a93ae87f6e9a3e6f773dcb9b13ea06e545498f4122d25688bc8d93cb13829df'}
+  - {seq: 1, role: markers, filename: assets/KR3ee012_001.markers.yaml, hash: 'sha256:7c19c3b7d15e27ffa8017ac3ace5f4b69ff8518e7d84e32180a2e850703aabf4'}
+  - {seq: 3, role: markers, filename: assets/KR3ee012_003.markers.yaml, hash: 'sha256:2c320e76086062a5a6f8ad90a87dc9ebac8e818d883ddce58f23950d15e5045e'}
 table_of_contents:
 - ref:
     seq: 0
@@ -635,4 +635,7 @@ table_of_contents:
   label: 經外奇穴
   type: section
   level: 3
-hash: sha256:38effad60d36284ea2e0f192b08ffc9a8c5b71ce98cd94d3624177d85f079314
+hash: sha256:eafacd98f343af5853a7fbf9715d938454b42b6703f7a664b8fb1f42a72db9e3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
