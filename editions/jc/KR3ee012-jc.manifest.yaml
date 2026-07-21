@@ -17,11 +17,11 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ee012_000-jc.yaml, hash: 'sha256:75adfe519c2bcb19d0e1e3bd31ebec80466c46e6de6607ffd0a94075bb86b19a'}
+  - {seq: 0, filename: KR3ee012_000-jc.yaml, hash: 'sha256:01b5bc507ecec4fa263282fa38270286b6b0a68025224b3d234b99817a23a824'}
   - {seq: 1, filename: KR3ee012_001-jc.yaml, hash: 'sha256:a8fde4bb20300167eca587dd63f33c2d6e45797d912a22de59cda762933bdf5d'}
   - {seq: 3, filename: KR3ee012_003-jc.yaml, hash: 'sha256:b13b97362dd831b41e4c09aceb757c6af18f00761061936c238431922e9c79a8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ee012_000-jc.markers.yaml, hash: 'sha256:29c1e4a3445044a7976478175a00f954f663c3a600108a8cd8d14595e3eba715'}
+  - {seq: 0, role: markers, filename: assets/KR3ee012_000-jc.markers.yaml, hash: 'sha256:4e2606598b8e7a39b43fa90ea751214cb5f94aa53c7353a1a2ac26995a00ff7b'}
   - {seq: 1, role: markers, filename: assets/KR3ee012_001-jc.markers.yaml, hash: 'sha256:849780ab1bf2cec402389ad11023d6885cc5eb403352f2e53f444b71f65ef50e'}
   - {seq: 3, role: markers, filename: assets/KR3ee012_003-jc.markers.yaml, hash: 'sha256:63ed05632b51545f5a84b27b714b0fe914875eb83ea91833e21903573fbd59d3'}
 table_of_contents:
@@ -29,7 +29,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ee012_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 326
   label: 繪圖針灸易學序
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ee012_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 326
     - 812
   label: 自序
@@ -635,4 +635,4 @@ table_of_contents:
   label: 經外奇穴
   type: section
   level: 3
-hash: sha256:02b808b2e3852ebf0345bb6423cdfa5ad5454db328d2312578185cc8bc13dae5
+hash: sha256:48929496823882534b6fe7beeb7548c09cded9f877baa46d9e67ce3bb80cc740
